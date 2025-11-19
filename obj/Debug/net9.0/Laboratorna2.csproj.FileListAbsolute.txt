@@ -1,0 +1,14 @@
+/Users/svetlanaena/Documents/Laboratorna2/bin/Debug/net9.0/Laboratorna2
+/Users/svetlanaena/Documents/Laboratorna2/bin/Debug/net9.0/Laboratorna2.deps.json
+/Users/svetlanaena/Documents/Laboratorna2/bin/Debug/net9.0/Laboratorna2.runtimeconfig.json
+/Users/svetlanaena/Documents/Laboratorna2/bin/Debug/net9.0/Laboratorna2.dll
+/Users/svetlanaena/Documents/Laboratorna2/bin/Debug/net9.0/Laboratorna2.pdb
+/Users/svetlanaena/Documents/Laboratorna2/obj/Debug/net9.0/Laboratorna2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/svetlanaena/Documents/Laboratorna2/obj/Debug/net9.0/Laboratorna2.AssemblyInfoInputs.cache
+/Users/svetlanaena/Documents/Laboratorna2/obj/Debug/net9.0/Laboratorna2.AssemblyInfo.cs
+/Users/svetlanaena/Documents/Laboratorna2/obj/Debug/net9.0/Laboratorna2.csproj.CoreCompileInputs.cache
+/Users/svetlanaena/Documents/Laboratorna2/obj/Debug/net9.0/Laboratorna2.dll
+/Users/svetlanaena/Documents/Laboratorna2/obj/Debug/net9.0/refint/Laboratorna2.dll
+/Users/svetlanaena/Documents/Laboratorna2/obj/Debug/net9.0/Laboratorna2.pdb
+/Users/svetlanaena/Documents/Laboratorna2/obj/Debug/net9.0/Laboratorna2.genruntimeconfig.cache
+/Users/svetlanaena/Documents/Laboratorna2/obj/Debug/net9.0/ref/Laboratorna2.dll
